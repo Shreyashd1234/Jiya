@@ -1,0 +1,132 @@
+/* Jiva Fertility Theme Overrides */
+/* Palette */
+/* Primary: #8E2DE2, Accent: #C42E8E, Dark: #111111, Text: #222222, Light: #F7F7FA */
+
+.btn__primary,
+.btn.btn__primary,
+.btn.btn__primary.btn__secondary-style2 {
+  background-color: #8E2DE2;
+  border-color: #8E2DE2;
+}
+.btn__primary:hover,
+.btn.btn__primary:hover,
+.btn.btn__primary.btn__secondary-style2:hover {
+  background-color: #6f20b1;
+  border-color: #6f20b1;
+}
+
+.btn__secondary.btn__rounded,
+.btn.btn__secondary {
+  background-color: #C42E8E;
+  border-color: #C42E8E;
+  color: #ffffff;
+}
+.btn__secondary.btn__rounded:hover,
+.btn.btn__secondary:hover {
+  background-color: #a92678;
+  border-color: #a92678;
+}
+
+.color-primary { color: #8E2DE2 !important; }
+.color-secondary { color: #C42E8E !important; }
+a { color: #8E2DE2; }
+a:hover { color: #6f20b1; }
+
+/* Header tweaks */
+.sticky-navbar .nav__item-link.active, .sticky-navbar .nav__item-link:hover { color: #8E2DE2; }
+.navbar .navbar-toggler .menu-lines span, .menu-lines span { background-color: #8E2DE2; }
+.navbar .navbar-brand img.logo-light,
+.navbar .navbar-brand img.logo-dark {
+  max-height: 100px;
+  height: 100px;
+  width: auto;
+  object-fit: contain;
+}
+/* Optional blend to reduce white box impact over colored areas */
+.header .navbar .navbar-brand img { mix-blend-mode: multiply; }
+
+@media (max-width: 991.98px) {
+  .navbar .navbar-brand img.logo-light,
+  .navbar .navbar-brand img.logo-dark {
+    max-height: 72px;
+    height: 72px;
+  }
+}
+
+/* Review cards */
+.testimonials-layout1 .testimonial-item, .review-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  padding: 24px;
+}
+.testimonials-layout1 .testimonial__title {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #222222;
+}
+.review-meta { display: flex; align-items: center; gap: 10px; margin-top: 12px; color: #666; font-size: 14px; }
+.review-stars { color: #FFC107; }
+
+/* Overlays and gradients */
+.bg-overlay-primary:before,
+.bg-overlay-blue-gradient:before,
+.bg-overlay-primary-gradient:before {
+  background-image: linear-gradient(135deg, rgba(142,45,226,0.85) 0%, rgba(196,46,142,0.85) 100%) !important;
+}
+
+/* Badges/mini accents */
+.icon-filled, .icon-outlined:hover { color: #C42E8E !important; }
+.feature-item .feature__icon i { color: #8E2DE2; }
+.feature-item:hover .feature__icon i { color: #C42E8E; }
+
+/* Form focus */
+.form-control:focus { border-color: #8E2DE2; box-shadow: 0 0 0 0.1rem rgba(142,45,226,0.2); }
+
+/* Section headings accent underline (if present) */
+.heading__title:after { background-color: #8E2DE2; }
+
+/* White buttons outlined */
+.btn__white, .btn.btn__white, .btn.btn__outlined { border-color: #8E2DE2; color: #8E2DE2; }
+.btn__white:hover, .btn.btn__white:hover, .btn.btn__outlined:hover { background-color: #8E2DE2; color: #ffffff; border-color: #8E2DE2; }
+
+/* Links styled as buttons */
+.btn__link { color: #8E2DE2; }
+.btn__link:hover { color: #6f20b1; }
+
+/* Sliders and arrows */
+.slick-dots li.slick-active button:before { color: #8E2DE2 !important; }
+.carousel-arrows-light .slick-arrow { background-color: #8E2DE2 !important; }
+
+/* Remove fees anywhere by hiding price elements if exist in template */
+[class*="price"], .pricing, .pricing__item, a[href*="pricing"], .btn[href*="pricing"] { display: none !important; }
+
+/* Gallery cards */
+.gallery .gallery-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+}
+.gallery .gallery-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform .35s ease;
+  display: block;
+}
+.gallery .gallery-card:hover img { transform: scale(1.06); }
+.gallery .gallery-card .caption {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 10px 14px;
+  color: #fff;
+  font-size: 14px;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.55) 100%);
+}
+@media (max-width: 767.98px) {
+  .gallery .gallery-card img { height: 180px; }
+}
+
+
